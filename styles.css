@@ -65,13 +65,16 @@ h1 {
 
 .role {
   margin-bottom: 2.5rem;
+  margin-right: -2rem;
+  margin-left: -2rem;
   padding-bottom: 1.25rem;
-  border-bottom: 1px solid #777;
+  border-bottom: 2px solid currentColor;
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 13px;
   font-weight: 400;
   letter-spacing: 2px;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .sidebar-section {
@@ -90,6 +93,13 @@ h1 {
   text-transform: uppercase;
 }
 
+.sidebar-section h2 {
+  width: 150px;
+  max-width: 100%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
 .sidebar-section p {
   margin-bottom: 0;
 }
@@ -98,6 +108,10 @@ h1 {
   margin: 0;
   padding: 0;
   list-style: none;
+}
+
+.skill-groups strong {
+  font-weight: 700;
 }
 
 .skill-groups li + li {
@@ -126,38 +140,27 @@ h1 {
 }
 
 .entry-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 1rem;
+  display: block;
   margin-bottom: 0.55rem;
 }
 
-.entry-header h3,
-.company-heading,
-.position h4 {
+.entry-header h3 {
   margin-bottom: 0.15rem;
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
-.entry-meta,
 .entry-date {
   margin-bottom: 0;
   color: #5d5d5d;
   font-size: 0.85rem;
+  text-align: left;
 }
 
 .entry-date {
-  flex: 0 0 auto;
-  text-align: right;
-}
-
-.entry-meta,
-.entry-date,
-.company-heading span {
   font-family: "Open Sans", Arial, sans-serif;
   font-size: 12px;
   font-weight: 400;
@@ -173,31 +176,10 @@ h1 {
   padding-left: 1.2rem;
 }
 
-.entry li + li {
-  margin-top: 0.2rem;
-}
-
-.company-heading {
-  padding-bottom: 0.45rem;
-  border-bottom: 1px solid #ccc;
-}
-
-.company-heading span {
-  color: #5d5d5d;
-}
-
-.position {
-  padding-top: 0.8rem;
-}
-
-.position h5 {
-  margin-bottom: 0.25rem;
-  font-size: 0.9rem;
-}
-
 .tags {
   display: flex;
   flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 0.35rem;
   margin: 0.75rem 0 0;
   padding: 0;
@@ -228,16 +210,17 @@ h1 {
     padding: 2rem 1.5rem;
   }
 
+  .role {
+    margin-right: -1.5rem;
+    margin-left: -1.5rem;
+  }
+
   .main-content {
     padding-top: 2.25rem;
   }
 }
 
 @media (max-width: 440px) {
-  .entry-header {
-    display: block;
-  }
-
   .entry-date {
     margin-top: 0.15rem;
     text-align: left;
@@ -271,8 +254,12 @@ h1 {
     padding: 1.5rem;
   }
 
-  .entry,
-  .position {
+  .role {
+    margin-right: -1.5rem;
+    margin-left: -1.5rem;
+  }
+
+  .entry {
     break-inside: avoid;
   }
 }
