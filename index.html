@@ -3,60 +3,70 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Lou Remedi's resume. Front-End Developer based in Paris, France.">
-  <title>Lou Remedi — Front-End Developer</title>
+  <meta name="description" content="Lou Remedi's resume. Front-End Developer based in Paris, France." data-i18n="meta.description" data-i18n-attribute="content">
+  <title data-i18n="meta.title">Lou Remedi — Front-End Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=17">
+  <link rel="stylesheet" href="./styles.css?v=22">
+  <script src="./resume.js" defer></script>
 </head>
 <body>
-  <div class="resume">
+  <div class="resume u-flex">
+    <nav class="page-actions u-flex u-pill" aria-label="Resume actions" data-i18n="actions.navigation" data-i18n-attribute="aria-label">
+      <div class="language-switch u-flex u-pill" role="group" aria-label="Language" data-i18n="actions.languageSwitch" data-i18n-attribute="aria-label" hidden>
+        <button class="language-option u-pill" type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+        <button class="language-option u-pill" type="button" data-language="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+      </div>
+      <button class="action-button u-pill" id="pdf-button" type="button" title="Open the print dialog to save this resume as a PDF" data-i18n="actions.pdfTitle" data-i18n-attribute="title"><span data-i18n="actions.pdf">PDF</span></button>
+      <a class="action-button u-pill" href="https://www.linkedin.com/in/louremedi/" target="_blank" rel="noopener noreferrer" data-i18n="actions.linkedin">LinkedIn</a>
+    </nav>
+
     <aside class="sidebar">
 
       <header>
-        <img class="avatar" src="./static/img/avatar.png" alt="Portrait of Lou Remedi">
+        <img class="avatar" src="./static/img/avatar.png" alt="Portrait of Lou Remedi" data-i18n="profile.portrait" data-i18n-attribute="alt">
         <div class="side-header">
-          <h1>Lou Remedi</h1>
-          <p class="role">Front-End Developer</p>
+          <h1 class="u-font-heading u-uppercase" data-i18n="profile.name">Lou Remedi</h1>
+          <p class="role u-font-heading u-uppercase" data-i18n="profile.role">Front-End Developer</p>
         </div>
       </header>
 
       <section class="sidebar-section" aria-labelledby="profile-heading">
-        <h2 id="profile-heading" class="responsive-hidden">Profile</h2>
-        <p>Front-End Developer specializing in Angular and TypeScript, with 10+ years of experience building scalable applications and accessible, responsive web experiences. Experienced in front-end architecture, CMS integrations, and cross-functional product delivery.</p>
+        <h2 id="profile-heading" class="responsive-hidden u-font-heading u-uppercase" data-i18n="profile.heading">Profile</h2>
+        <p data-i18n="profile.summary">Front-End Developer specializing in Angular and TypeScript, with 10+ years of experience building scalable applications and accessible, responsive web experiences. Experienced in front-end architecture, CMS integrations, and cross-functional product delivery.</p>
       </section>
 
       <section class="sidebar-section" aria-labelledby="location-heading">
-        <h2 id="location-heading" class="responsive-hidden">Location</h2>
-        <p>Paris, France</p>
+        <h2 id="location-heading" class="responsive-hidden u-font-heading u-uppercase" data-i18n="location.heading">Location</h2>
+        <p data-i18n="location.value">Paris, France</p>
       </section>
 
       <section class="sidebar-section responsive-hidden" aria-labelledby="skills-heading">
-        <h2 id="skills-heading">Skills</h2>
-        <ul class="skill-groups">
-          <li><strong>Front End:</strong> JavaScript, TypeScript, Angular, React, Vue.js</li>
-          <li><strong>Web UI:</strong> HTML5, CSS3, Sass, Bootstrap, jQuery</li>
-          <li><strong>CMS &amp; E-commerce:</strong> WordPress, Drupal, PrestaShop, Twig</li>
-          <li><strong>Accessibility &amp; Optimization:</strong> RGAA, responsive design, SEO, performance</li>
-          <li><strong>Additional skill:</strong> Java</li>
+        <h2 id="skills-heading" class="u-font-heading u-uppercase" data-i18n="skills.heading">Skills</h2>
+        <ul class="skill-groups u-list-reset">
+          <li><strong data-i18n="skills.frontEndLabel">Front End:</strong> <span data-i18n="skills.frontEnd">JavaScript, TypeScript, Angular, React, Vue.js</span></li>
+          <li><strong data-i18n="skills.webUiLabel">Web UI:</strong> <span data-i18n="skills.webUi">HTML5, CSS3, Sass, Bootstrap, jQuery</span></li>
+          <li><strong data-i18n="skills.cmsLabel">CMS &amp; E-commerce:</strong> <span data-i18n="skills.cms">WordPress, Drupal, PrestaShop, Twig</span></li>
+          <li><strong data-i18n="skills.accessibilityLabel">Accessibility &amp; Optimization:</strong> <span data-i18n="skills.accessibility">RGAA, responsive design, SEO, performance</span></li>
+          <li><strong data-i18n="skills.additionalLabel">Additional skill:</strong> <span data-i18n="skills.additional">Java</span></li>
         </ul>
       </section>
     </aside>
 
     <main class="main-content">
       <section class="resume-section" aria-labelledby="experience-heading">
-        <h2 id="experience-heading">Experience</h2>
+        <h2 id="experience-heading" class="u-font-heading u-uppercase" data-i18n="experience.heading">Experience</h2>
 
         <article class="entry">
           <header class="entry-header">
-            <h3>Front-End Developer @ SITA</h3>
-            <p class="entry-date">CDI · jan. 2019 – present · 8 yrs</p>
+            <h3 class="u-font-heading u-uppercase" data-i18n="experience.sita.title">Front-End Developer @ SITA</h3>
+            <p class="entry-date" data-i18n="experience.sita.date">CDI · jan. 2019 – present · 8 yrs</p>
           </header>
-          <p>Building custom Angular solutions for the aviation industry, with a focus on sustainability, operational efficiency, and resource optimization.</p>
-          <p>In charge of the technical ownership of the front-end architecture and implementation, working closely with cross-functional teams to deliver scalable, maintainable applications that support the product ongoing evolution.</p>
-          <p>Supports learning and knowledge transfer by mentoring Master-level university students and coordinating student projects.</p>
-          <ul class="tags" aria-label="Technologies">
+          <p data-i18n="experience.sita.description1">Building custom Angular solutions for the aviation industry, with a focus on sustainability, operational efficiency, and resource optimization.</p>
+          <p data-i18n="experience.sita.description2">In charge of the technical ownership of the front-end architecture and implementation, working closely with cross-functional teams to deliver scalable, maintainable applications that support the product ongoing evolution.</p>
+          <p data-i18n="experience.sita.description3">Supports learning and knowledge transfer by mentoring Master-level university students and coordinating student projects.</p>
+          <ul class="tags u-flex u-list-reset" aria-label="Technologies" data-i18n="actions.technologies" data-i18n-attribute="aria-label">
             <li>Angular</li>
             <li>Sass</li>
             <li>Java</li>
@@ -65,28 +75,28 @@
 
         <article class="entry">
           <header class="entry-header">
-            <h3>Front-End Developer @ Alter Way</h3>
-            <p class="entry-date">CDI · jan. 2017 – oct. 2018 · 1 yr 10 mos</p>
+            <h3 class="u-font-heading u-uppercase" data-i18n="experience.alterWay.title">Front-End Developer @ Alter Way</h3>
+            <p class="entry-date" data-i18n="experience.alterWay.date">CDI · jan. 2017 – oct. 2018 · 1 yr 10 mos</p>
           </header>
-          <p>Develops and integrates front-end solutions for client websites with CMS platforms including WordPress, Drupal, and Prestashop. Implements front-end architectures and custom modules tailored to client needs, ensuring responsive and maintainable interfaces.</p>
-          <p>Ensures accessibility compliance (RGAA standards) through audits and development practices, delivering inclusive web experiences. Collaborates on design integration, translating visual identities into functional, responsive web pages.</p>
-          <ul class="tags" aria-label="Technologies">
+          <p data-i18n="experience.alterWay.description1">Develops and integrates front-end solutions for client websites with CMS platforms including WordPress, Drupal, and Prestashop. Implements front-end architectures and custom modules tailored to client needs, ensuring responsive and maintainable interfaces.</p>
+          <p data-i18n="experience.alterWay.description2">Ensures accessibility compliance (RGAA standards) through audits and development practices, delivering inclusive web experiences. Collaborates on design integration, translating visual identities into functional, responsive web pages.</p>
+          <ul class="tags u-flex u-list-reset" aria-label="Technologies" data-i18n="actions.technologies" data-i18n-attribute="aria-label">
             <li>Vue.js</li>
             <li>React</li>
             <li>WordPress</li>
             <li>Drupal</li>
-            <li>Accessibility</li>
+            <li data-i18n="experience.accessibilityTag">Accessibility</li>
           </ul>
         </article>
 
         <article class="entry">
           <header class="entry-header">
-            <h3>Web Integrator @ Webcom</h3>
-            <p class="entry-date">apprenticeship · feb. 2016 – jan. 2017 · 1 yr</p>
+            <h3 class="u-font-heading u-uppercase" data-i18n="experience.webcom.title">Web Integrator @ Webcom</h3>
+            <p class="entry-date" data-i18n="experience.webcom.date">apprenticeship · feb. 2016 – jan. 2017 · 1 yr</p>
           </header>
-          <p>Develops and integrates commercial websites, landing pages, and e-commerce solutions. Creates customized themes and modules to meet client-specific requirements while ensuring responsive and maintainable designs.</p>
-          <p>Focuses on website performance, responsive optimization, and SEO best practices during deployment, delivering high-quality and effective digital experiences.</p>
-          <ul class="tags" aria-label="Technologies">
+          <p data-i18n="experience.webcom.description1">Develops and integrates commercial websites, landing pages, and e-commerce solutions. Creates customized themes and modules to meet client-specific requirements while ensuring responsive and maintainable designs.</p>
+          <p data-i18n="experience.webcom.description2">Focuses on website performance, responsive optimization, and SEO best practices during deployment, delivering high-quality and effective digital experiences.</p>
+          <ul class="tags u-flex u-list-reset" aria-label="Technologies" data-i18n="actions.technologies" data-i18n-attribute="aria-label">
             <li>Prestashop</li>
             <li>Sass</li>
             <li>jQuery</li>
@@ -95,25 +105,25 @@
       </section>
 
       <section class="resume-section" aria-labelledby="education-heading">
-        <h2 id="education-heading">Education</h2>
+        <h2 id="education-heading" class="u-font-heading u-uppercase" data-i18n="education.heading">Education</h2>
         <article class="entry">
           <header class="entry-header">
-            <h3>Java Fundamentals @ Infini Software</h3>
-            <p class="entry-date">5 days course · nov. 2020</p>
+            <h3 class="u-font-heading u-uppercase" data-i18n="education.java.title">Java Fundamentals @ Infini Software</h3>
+            <p class="entry-date" data-i18n="education.java.date">5 days course · nov. 2020</p>
           </header>
         </article>
         <article class="entry">
           <header class="entry-header">
-            <h3>Accessibility RGAA 3.0 @ Access42</h3>
-            <p class="entry-date">3 days course · jan. 2017</p>
+            <h3 class="u-font-heading u-uppercase" data-i18n="education.accessibility.title">Accessibility RGAA 3.0 @ Access42</h3>
+            <p class="entry-date" data-i18n="education.accessibility.date">3 days course · jan. 2017</p>
           </header>
         </article>
         <article class="entry">
           <header class="entry-header">
-            <h3>Web Development @ Institut F2i</h3>
-            <p class="entry-date">work-study program · feb. 2016 – juil. 2017</p>
+            <h3 class="u-font-heading u-uppercase" data-i18n="education.webDevelopment.title">Web Development @ Institut F2i</h3>
+            <p class="entry-date" data-i18n="education.webDevelopment.date">work-study program · feb. 2016 – juil. 2017</p>
           </header>
-          <p>Non-certified training.</p>
+          <p data-i18n="education.webDevelopment.description">Non-certified training.</p>
         </article>
       </section>
     </main>

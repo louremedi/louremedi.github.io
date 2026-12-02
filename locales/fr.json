@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "Lou Remedi — Développeur front-end",
+    "description": "CV de Lou Remedi, développeur front-end basé à Paris, France."
+  },
+  "actions": {
+    "navigation": "Actions du CV",
+    "pdf": "PDF",
+    "pdfTitle": "Ouvrir la boîte d’impression, puis choisir « Enregistrer au format PDF ».",
+    "languageSwitch": "Langue",
+    "linkedin": "LinkedIn",
+    "technologies": "Technologies"
+  },
+  "profile": {
+    "portrait": "Portrait de Lou Remedi",
+    "name": "Lou Remedi",
+    "role": "Développeur front-end",
+    "heading": "Profil",
+    "summary": "Développeur front-end spécialisé en Angular et TypeScript, avec plus de 10 ans d’expérience dans la création d’applications évolutives et d’expériences web accessibles et adaptatives. Expérience en architecture front-end, intégration de CMS et livraison de produits avec des équipes pluridisciplinaires."
+  },
+  "location": {
+    "heading": "Localisation",
+    "value": "Paris, France"
+  },
+  "skills": {
+    "heading": "Compétences",
+    "frontEndLabel": "Front-end :",
+    "frontEnd": "JavaScript, TypeScript, Angular, React, Vue.js",
+    "webUiLabel": "Interface web :",
+    "webUi": "HTML5, CSS3, Sass, Bootstrap, jQuery",
+    "cmsLabel": "CMS et e-commerce :",
+    "cms": "WordPress, Drupal, PrestaShop, Twig",
+    "accessibilityLabel": "Accessibilité et optimisation :",
+    "accessibility": "RGAA, conception responsive, SEO, performances",
+    "additionalLabel": "Compétence complémentaire :",
+    "additional": "Java"
+  },
+  "experience": {
+    "heading": "Expérience",
+    "sita": {
+      "title": "Développeur front-end @ SITA",
+      "date": "CDI · janv. 2019 – aujourd’hui · 8 ans",
+      "description1": "Développement de solutions Angular sur mesure pour le secteur aérien, axées sur la durabilité, l’efficacité opérationnelle et l’optimisation des ressources.",
+      "description2": "Responsable de l’architecture et de l’implémentation front-end, en étroite collaboration avec des équipes pluridisciplinaires pour créer des applications évolutives et maintenables qui accompagnent l’évolution du produit.",
+      "description3": "Accompagnement d’étudiants de niveau master et coordination de projets étudiants pour favoriser l’apprentissage et le partage des connaissances."
+    },
+    "alterWay": {
+      "title": "Développeur front-end @ Alter Way",
+      "date": "CDI · janv. 2017 – oct. 2018 · 1 an et 10 mois",
+      "description1": "Conçoit et intègre des interfaces front-end pour des sites clients utilisant des CMS tels que WordPress, Drupal et PrestaShop. Réalise des architectures front-end et des modules sur mesure, adaptés aux besoins des clients, pour des interfaces responsive et faciles à maintenir.",
+      "description2": "Veille au respect des normes d’accessibilité RGAA grâce à des audits et aux bonnes pratiques de développement. Collabore à l’intégration graphique pour transformer les identités visuelles en pages web fonctionnelles et responsive."
+    },
+    "accessibilityTag": "Accessibilité",
+    "webcom": {
+      "title": "Intégrateur web @ Webcom",
+      "date": "apprentissage · févr. 2016 – janv. 2017 · 1 an",
+      "description1": "Conçoit et intègre des sites commerciaux, des pages d’atterrissage et des solutions e-commerce. Crée des thèmes et modules personnalisés répondant aux besoins des clients, avec des interfaces responsive et faciles à maintenir.",
+      "description2": "Optimise les performances, l’affichage responsive et le référencement naturel lors de la mise en ligne, afin de proposer des expériences numériques efficaces et de qualité."
+    }
+  },
+  "education": {
+    "heading": "Formation",
+    "java": {
+      "title": "Fondamentaux de Java @ Infini Software",
+      "date": "Formation de 5 jours · nov. 2020"
+    },
+    "accessibility": {
+      "title": "Accessibilité RGAA 3.0 @ Access42",
+      "date": "Formation de 3 jours · janv. 2017"
+    },
+    "webDevelopment": {
+      "title": "Développement web @ Institut F2i",
+      "date": "Formation en alternance · févr. 2016 – juil. 2017",
+      "description": "Formation non certifiante."
+    }
+  }
+}
