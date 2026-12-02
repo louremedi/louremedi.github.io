@@ -1,6 +1,6 @@
 :root {
   --resume-max-width: 80rem;
-  --sidebar-width: 30rem;
+  --sidebar-width: 28rem;
   --font-body: "Open Sans", Arial, sans-serif;
   --font-heading: "Montserrat", Arial, sans-serif;
   --color-scheme: dark;
@@ -67,7 +67,6 @@ body {
 
 .resume {
   position: relative;
-  flex-direction: row;
   max-width: var(--resume-max-width);
   margin: 0 auto;
   background: var(--color-surface);
@@ -173,8 +172,6 @@ body {
 h1,
 h2,
 h3,
-h4,
-h5,
 p {
   margin-top: 0;
 }
@@ -189,20 +186,23 @@ h1 {
 }
 
 .role {
-  margin-bottom: 3rem;
-  padding-bottom: 3rem;
-  border-bottom: 2px solid currentColor;
+  margin-bottom: 0.6rem;
   font-size: 1.5rem;
   font-weight: 400;
   letter-spacing: 0.2rem;
   white-space: nowrap;
 }
 
-.sidebar-section {
-  margin: 3rem;
+.location {
+  margin-bottom: 3rem;
+  padding-bottom: 3rem;
+  border-bottom: 2px solid currentColor;
 }
 
-.sidebar-section h2,
+.sidebar-section {
+  margin: 3rem 2rem;
+}
+
 .resume-section > h2 {
   margin-bottom: 1.1rem;
   padding-bottom: 0.6rem;
@@ -210,25 +210,11 @@ h1 {
   font-size: 1.9rem;
   font-weight: 700;
   letter-spacing: 0.1rem;
-}
-
-.sidebar-section h2 {
-  width: 15rem;
-  max-width: 100%;
-  margin-right: auto;
-  margin-left: auto;
+  color: var(--color-charcoal);
 }
 
 .sidebar-section p {
   margin-bottom: 0;
-}
-
-.skill-groups strong {
-  font-weight: 700;
-}
-
-.skill-groups li + li {
-  margin-top: 0.8rem;
 }
 
 .main-content {
@@ -238,10 +224,6 @@ h1 {
 
 .resume-section + .resume-section {
   margin-top: 2.8rem;
-}
-
-.resume-section > h2 {
-  color: var(--color-charcoal);
 }
 
 .entry {
@@ -274,13 +256,8 @@ h1 {
   text-align: left;
 }
 
-.entry p,
-.entry ul {
+.entry p {
   margin-bottom: 0.7rem;
-}
-
-.entry ul:not(.tags) {
-  padding-left: 1.3rem;
 }
 
 .tags {
@@ -301,14 +278,6 @@ h1 {
 }
 
 @media (max-width: 43.75rem) {
-  .responsive-hidden {
-    display: none;
-  }
-
-  body {
-    padding: 0;
-  }
-
   .resume {
     flex-direction: column;
   }
@@ -352,6 +321,10 @@ h1 {
 
   .role {
     margin: 0;
+  }
+
+  .location {
+    margin: 0;
     padding: 0;
     border: 0;
   }
@@ -376,18 +349,12 @@ h1 {
   }
 
   body {
-    padding: 0;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
 
   .resume {
     max-width: none;
-    box-shadow: none;
-  }
-
-  .main-content {
-    padding: 3rem;
   }
 
   .sidebar {
@@ -397,11 +364,8 @@ h1 {
   }
 
   .main-content {
+    padding: 3rem;
     flex-basis: 70%;
-  }
-
-  .entry {
-    break-inside: avoid;
   }
 
   .page-actions {

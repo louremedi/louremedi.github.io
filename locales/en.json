@@ -15,25 +15,10 @@
     "portrait": "Portrait of Lou Remedi",
     "name": "Lou Remedi",
     "role": "Front-End Developer",
-    "heading": "Profile",
     "summary": "Front-End Developer specializing in Angular and TypeScript, with 10+ years of experience building scalable applications and accessible, responsive web experiences. Experienced in front-end architecture, CMS integrations, and cross-functional product delivery."
   },
   "location": {
-    "heading": "Location",
     "value": "Paris, France"
-  },
-  "skills": {
-    "heading": "Skills",
-    "frontEndLabel": "Front End:",
-    "frontEnd": "JavaScript, TypeScript, Angular, React, Vue.js",
-    "webUiLabel": "Web UI:",
-    "webUi": "HTML5, CSS3, Sass, Bootstrap, jQuery",
-    "cmsLabel": "CMS & E-commerce:",
-    "cms": "WordPress, Drupal, PrestaShop, Twig",
-    "accessibilityLabel": "Accessibility & Optimization:",
-    "accessibility": "RGAA, responsive design, SEO, performance",
-    "additionalLabel": "Additional skill:",
-    "additional": "Java"
   },
   "experience": {
     "heading": "Experience",
@@ -42,20 +27,24 @@
       "date": "CDI · jan. 2019 – present · 8 yrs",
       "description1": "Building custom Angular solutions for the aviation industry, with a focus on sustainability, operational efficiency, and resource optimization.",
       "description2": "In charge of the technical ownership of the front-end architecture and implementation, working closely with cross-functional teams to deliver scalable, maintainable applications that support the product ongoing evolution.",
-      "description3": "Supports learning and knowledge transfer by mentoring Master-level university students and coordinating student projects."
+      "description3": "Supports learning and knowledge transfer by mentoring Master-level university students and coordinating student projects.",
+      "architectureTag": "Front-End Architecture"
     },
     "alterWay": {
       "title": "Front-End Developer @ Alter Way",
       "date": "CDI · jan. 2017 – oct. 2018 · 1 yr 10 mos",
       "description1": "Develops and integrates front-end solutions for client websites with CMS platforms including WordPress, Drupal, and Prestashop. Implements front-end architectures and custom modules tailored to client needs, ensuring responsive and maintainable interfaces.",
-      "description2": "Ensures accessibility compliance (RGAA standards) through audits and development practices, delivering inclusive web experiences. Collaborates on design integration, translating visual identities into functional, responsive web pages."
+      "description2": "Ensures accessibility compliance (RGAA standards) through audits and development practices, delivering inclusive web experiences. Collaborates on design integration, translating visual identities into functional, responsive web pages.",
+      "rgaaTag": "RGAA Accessibility"
     },
-    "accessibilityTag": "Accessibility",
+    "responsiveTag": "Responsive Design",
     "webcom": {
       "title": "Web Integrator @ Webcom",
       "date": "apprenticeship · feb. 2016 – jan. 2017 · 1 yr",
       "description1": "Develops and integrates commercial websites, landing pages, and e-commerce solutions. Creates customized themes and modules to meet client-specific requirements while ensuring responsive and maintainable designs.",
-      "description2": "Focuses on website performance, responsive optimization, and SEO best practices during deployment, delivering high-quality and effective digital experiences."
+      "description2": "Focuses on website performance, responsive optimization, and SEO best practices during deployment, delivering high-quality and effective digital experiences.",
+      "seoTag": "SEO",
+      "performanceTag": "Performance"
     }
   },
   "education": {
