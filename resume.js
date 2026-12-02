@@ -2,8 +2,20 @@ const languageSwitch = document.querySelector(".language-switch");
 const pdfButton = document.querySelector("#pdf-button");
 const shareButton = document.querySelector("#share-button");
 const translations = Array.from(document.querySelectorAll("[data-i18n]"));
+const siteRoot = new URL("./", document.currentScript.src);
+const canonicalLink = document.querySelector('link[rel="canonical"]');
+const openGraphUrl = document.querySelector('meta[property="og:url"]');
 
 let currentLanguage = document.documentElement.lang;
+
+function getLanguageUrl(language) {
+  return new URL(language === "fr" ? "fr/" : "./", siteRoot);
+}
+
+function getLanguageFromLocation() {
+  const frenchPath = getLanguageUrl("fr").pathname;
+  return window.location.pathname.startsWith(frenchPath) ? "fr" : "en";
+}
 
 if (typeof navigator.share === "function") {
   document.body.classList.add("supports-web-share");
@@ -44,7 +56,7 @@ function getTranslation(dictionary, key) {
 }
 
 async function applyLanguage(language) {
-  const response = await fetch(`./locales/${language}.json?v=2`, { cache: "no-cache" });
+  const response = await fetch(new URL(`locales/${language}.json?v=3`, siteRoot), { cache: "no-cache" });
   if (!response.ok) {
     throw new Error(`Could not load ${language} translations (${response.status}).`);
   }
@@ -70,6 +82,8 @@ async function applyLanguage(language) {
 
   languageSwitch.setAttribute("aria-checked", String(language === "fr"));
   languageSwitch.dataset.activeLanguage = language;
+  canonicalLink.href = getLanguageUrl(language).href;
+  openGraphUrl.content = getLanguageUrl(language).href;
   document.documentElement.lang = language;
   currentLanguage = language;
   languageSwitch.hidden = false;
@@ -88,6 +102,7 @@ languageSwitch.addEventListener("click", async () => {
 
   try {
     await applyLanguage(language);
+    window.history.pushState({ language }, "", getLanguageUrl(language));
   } catch (error) {
     showLanguageError(error);
   } finally {
@@ -95,7 +110,23 @@ languageSwitch.addEventListener("click", async () => {
   }
 });
 
-languageSwitch.disabled = true;
-applyLanguage(currentLanguage).catch(showLanguageError).finally(() => {
-  languageSwitch.disabled = false;
+window.addEventListener("popstate", async () => {
+  const language = getLanguageFromLocation();
+  if (language === currentLanguage) {
+    return;
+  }
+
+  languageSwitch.disabled = true;
+
+  try {
+    await applyLanguage(language);
+  } catch (error) {
+    showLanguageError(error);
+  } finally {
+    languageSwitch.disabled = false;
+  }
 });
+
+languageSwitch.setAttribute("aria-checked", String(currentLanguage === "fr"));
+languageSwitch.dataset.activeLanguage = currentLanguage;
+languageSwitch.hidden = false;

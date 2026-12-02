@@ -1,7 +1,8 @@
 {
   "meta": {
     "title": "Lou Remedi — Développeur front-end",
-    "description": "CV de Lou Remedi, développeur front-end basé à Paris, France."
+    "ogLocale": "fr_FR",
+    "description": "Développeur front-end avec plus de 10 ans d’expérience dans la création d’applications web accessibles et adaptatives avec Angular et TypeScript. Basé à Paris, France."
   },
   "actions": {
     "navigation": "Actions du CV",

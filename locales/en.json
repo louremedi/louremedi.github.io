@@ -1,7 +1,8 @@
 {
   "meta": {
     "title": "Lou Remedi — Front-End Developer",
-    "description": "Lou Remedi's resume. Front-End Developer based in Paris, France."
+    "ogLocale": "en_US",
+    "description": "Front-End Developer with 10+ years of experience building accessible, responsive web apps with Angular and TypeScript. Based in Paris, France."
   },
   "actions": {
     "navigation": "Resume actions",
