@@ -26,7 +26,7 @@ function getTranslation(dictionary, key) {
 }
 
 async function applyLanguage(language) {
-  const response = await fetch(`./locales/${language}.json`);
+  const response = await fetch(`./locales/${language}.json?v=2`, { cache: "no-cache" });
   if (!response.ok) {
     throw new Error(`Could not load ${language} translations (${response.status}).`);
   }
