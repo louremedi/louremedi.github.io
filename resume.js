@@ -1,9 +1,27 @@
-const languageOptions = Array.from(document.querySelectorAll(".language-option"));
 const languageSwitch = document.querySelector(".language-switch");
 const pdfButton = document.querySelector("#pdf-button");
+const shareButton = document.querySelector("#share-button");
 const translations = Array.from(document.querySelectorAll("[data-i18n]"));
 
 let currentLanguage = document.documentElement.lang;
+
+if (typeof navigator.share === "function") {
+  document.body.classList.add("supports-web-share");
+  shareButton.addEventListener("click", async () => {
+    try {
+      await navigator.share({
+        title: document.title,
+        url: window.location.href
+      });
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "AbortError") {
+        return;
+      }
+
+      console.error("Resume sharing failed.", error);
+    }
+  });
+}
 
 function isRecord(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
@@ -50,10 +68,8 @@ async function applyLanguage(language) {
     }
   });
 
-  languageOptions.forEach((option) => {
-    option.setAttribute("aria-pressed", String(option.dataset.language === language));
-  });
-
+  languageSwitch.setAttribute("aria-checked", String(language === "fr"));
+  languageSwitch.dataset.activeLanguage = language;
   document.documentElement.lang = language;
   currentLanguage = language;
   languageSwitch.hidden = false;
@@ -66,34 +82,20 @@ function showLanguageError(error) {
 
 pdfButton.addEventListener("click", () => window.print());
 
-languageOptions.forEach((option) => {
-  option.addEventListener("click", async () => {
-    const language = option.dataset.language;
-    if (language === currentLanguage) {
-      return;
-    }
+languageSwitch.addEventListener("click", async () => {
+  const language = currentLanguage === "en" ? "fr" : "en";
+  languageSwitch.disabled = true;
 
-    languageOptions.forEach((languageOption) => {
-      languageOption.disabled = true;
-    });
-
-    try {
-      await applyLanguage(language);
-    } catch (error) {
-      showLanguageError(error);
-    } finally {
-      languageOptions.forEach((languageOption) => {
-        languageOption.disabled = false;
-      });
-    }
-  });
+  try {
+    await applyLanguage(language);
+  } catch (error) {
+    showLanguageError(error);
+  } finally {
+    languageSwitch.disabled = false;
+  }
 });
 
-languageOptions.forEach((option) => {
-  option.disabled = true;
-});
+languageSwitch.disabled = true;
 applyLanguage(currentLanguage).catch(showLanguageError).finally(() => {
-  languageOptions.forEach((option) => {
-    option.disabled = false;
-  });
+  languageSwitch.disabled = false;
 });

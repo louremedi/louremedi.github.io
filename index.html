@@ -13,15 +13,6 @@
 </head>
 <body>
   <div class="resume u-flex">
-    <nav class="page-actions u-flex u-pill" aria-label="Resume actions" data-i18n="actions.navigation" data-i18n-attribute="aria-label">
-      <div class="language-switch u-flex u-pill" role="group" aria-label="Language" data-i18n="actions.languageSwitch" data-i18n-attribute="aria-label" hidden>
-        <button class="language-option u-pill" type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
-        <button class="language-option u-pill" type="button" data-language="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
-      </div>
-      <button class="action-button u-pill" id="pdf-button" type="button" title="Open the print dialog to save this resume as a PDF" data-i18n="actions.pdfTitle" data-i18n-attribute="title"><span data-i18n="actions.pdf">PDF</span></button>
-      <a class="action-button u-pill" href="https://www.linkedin.com/in/louremedi/" target="_blank" rel="noopener noreferrer" data-i18n="actions.linkedin">LinkedIn</a>
-    </nav>
-
     <aside class="sidebar">
 
       <header>
@@ -36,6 +27,25 @@
       <section class="sidebar-section">
         <p data-i18n="profile.summary">Front-End Developer specializing in Angular and TypeScript, with 10+ years of experience building scalable applications and accessible, responsive web experiences. Experienced in front-end architecture, CMS integrations, and cross-functional product delivery.</p>
       </section>
+
+      <nav class="page-actions u-flex u-pill" aria-label="Resume actions" data-i18n="actions.navigation" data-i18n-attribute="aria-label">
+        <button class="language-switch u-flex u-pill" type="button" role="switch" aria-label="French language" aria-checked="false" data-i18n="actions.languageSwitch" data-i18n-attribute="aria-label" data-active-language="en" hidden>
+          <span class="language-option" lang="en">EN</span>
+          <span class="language-option" lang="fr">FR</span>
+        </button>
+        <button class="action-button u-pill" id="pdf-button" type="button" title="Open the print dialog to save this resume as a PDF" data-i18n="actions.pdfTitle" data-i18n-attribute="title">
+          <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 8V3h10v5h2a2 2 0 0 1 2 2v7h-4v4H7v-4H3v-7a2 2 0 0 1 2-2h2Zm2-3v3h6V5H9Zm6 14v-5H9v5h6Zm2-3h2v-6H5v6h2v-4h10v4Zm0-6a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+          <span data-i18n="actions.pdf">PDF</span>
+        </button>
+        <button class="action-button share-button u-pill" id="share-button" type="button">
+          <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 16a3 3 0 0 0-2.65 1.6l-6.7-3.85a3.1 3.1 0 0 0 0-3.5l6.7-3.85A3 3 0 1 0 14.5 5c0 .2.02.4.06.6L7.86 9.45a3 3 0 1 0 0 5.1l6.7 3.85a3 3 0 1 0 3.44-2.4Z"/></svg>
+          <span data-i18n="actions.share">Share</span>
+        </button>
+        <a class="action-button u-pill" href="https://www.linkedin.com/in/louremedi/" target="_blank" rel="noopener noreferrer">
+          <svg class="action-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5.2 3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.3 9h3.8v12H3.3V9Zm6.2 0h3.6v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.8 0 4.5 2.5 4.5 5.7V21h-3.8v-5.8c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9.5V9Z"/></svg>
+          <span data-i18n="actions.linkedin">LinkedIn</span>
+        </a>
+      </nav>
 
     </aside>
 
